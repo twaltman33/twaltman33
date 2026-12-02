@@ -1,4 +1,4 @@
-# Hi Im Timothy Waltman
+# Hello Im Timothy Waltman!👋
 
 I'm a Computer Science student at **West Chester University** focused on **cybersecurity**. I like finding out how systems work so I can figure out how to protect them. I'm building a homelab as a safe place to practice: setting up servers, watching traffic with Wireshark, and learning how attacks happen and how to defend against them.
 

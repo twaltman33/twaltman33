@@ -20,6 +20,7 @@ I'm looking for **internships and entry-level roles in security**, and I'm eager
 ## What I'm working on
 
 - 📚 Studying for Network+, the networking foundation for security work
+- Also starting a networking project hopefully to be released by December 30th
 
 ## Get in touch
 
